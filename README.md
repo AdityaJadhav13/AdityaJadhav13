@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://adityajadhav.space"><img src="https://img.shields.io/badge/Portfolio-adityajadhav.space-f4f3ef?style=for-the-badge&logo=googlechrome&logoColor=2b3bff" alt="Portfolio" /></a>
+  <a href="https://adityajadhav.space"><img src="https://img.shields.io/badge/Portfolio-adityajadhav.space-f4f3ef?style=for-the-badge&labelColor=f4f3ef&logo=googlechrome&logoColor=2b3bff" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jadhavaaditya"><img src="https://img.shields.io/badge/LinkedIn-f4f3ef?style=for-the-badge&logo=linkedin&logoColor=2b3bff" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/aditya._.jadhav/"><img src="https://img.shields.io/badge/Instagram-f4f3ef?style=for-the-badge&logo=instagram&logoColor=2b3bff" alt="Instagram" /></a>
   <a href="mailto:adityajadhav130706@gmail.com"><img src="https://img.shields.io/badge/Email-f4f3ef?style=for-the-badge&logo=gmail&logoColor=2b3bff" alt="Email" /></a>
