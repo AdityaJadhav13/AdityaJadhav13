@@ -4,6 +4,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/banner-collage.jpg" alt="Real photos of Aditya Jadhav's robots, ESP32 builds, solar prototype and hackathon trophies, with the Claude and ChatGPT logos" width="100%" />
+</p>
+
+<p align="center">
   <a href="https://adityajadhav.space">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2B3BFF&center=true&vCenter=true&width=640&lines=Research+Intern+%40+IIT+(BHU)+Varanasi;Electronics+%26+Computer+Engineering+%40+TSEC;I+build+Flutter+apps%2C+computer+vision+and+robots;Hackathon+winner+%C2%B7+India+Innovates+finalist" alt="Typing intro" />
   </a>
