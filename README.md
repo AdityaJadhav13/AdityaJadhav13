@@ -7,6 +7,7 @@ Electronics & Computer Engineering student at **Thakur Shyamnarayan Engineering 
 [![Portfolio](https://img.shields.io/badge/Portfolio-adityajadhav.space-111111?logo=googlechrome&logoColor=white)](https://adityajadhav.space) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jadhavaaditya) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/aditya._.jadhav/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityajadhav130706@gmail.com)
 
 ## 🚀 Experience
+- **Research Intern**, Indian Institute of Technology (BHU) Varanasi (Dec 2026–present)
 - **R&D Engineering Intern**, UNIVITT AI Technologies (Jun–Jul 2026): alloy-wheel inspection proof of concept with Python, OpenCV and ESP32, about 94–95% measurement accuracy
 - **Technical Editor & Digital Operations**, My Maha Rashtra Newspaper (Aug 2025–present)
 - **Technical Head**, Robotics & Automation Club, TSEC (Jan 2024–present)
