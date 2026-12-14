@@ -133,14 +133,10 @@ Private notes-sharing app for a study group.<br/><br/>
 
 ---
 
-### 📊 GitHub activity
+### 📊 Languages I write most
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AdityaJadhav13&show_icons=true&hide_border=true&count_private=true&bg_color=f4f3ef&title_color=2b3bff&text_color=111110&icon_color=2b3bff" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaJadhav13&layout=compact&hide_border=true&bg_color=f4f3ef&title_color=2b3bff&text_color=111110" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=AdityaJadhav13&hide_border=true&background=f4f3ef&ring=2b3bff&fire=2b3bff&currStreakNum=111110&sideNums=111110&currStreakLabel=2b3bff&sideLabels=111110&dates=66655f&stroke=eae8e2" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaJadhav13&layout=compact&hide_border=true&bg_color=f4f3ef&title_color=2b3bff&text_color=111110&custom_title=Most%20used%20languages" alt="Most used languages" />
 </p>
 
 <p align="center">
