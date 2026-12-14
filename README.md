@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111110&height=170&section=header&text=ADITYA%20JADHAV&fontSize=60&fontColor=f4f3ef&fontAlignY=42&desc=Apps%20%C2%B7%20AI%20%C2%B7%20Embedded%20Hardware%20%E2%80%94%20Mumbai&descAlignY=72&descSize=17" alt="Aditya Jadhav" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=f4f3ef&height=170&section=header&text=ADITYA%20JADHAV&fontSize=60&fontColor=111110&fontAlignY=42&desc=Apps%20%C2%B7%20AI%20%C2%B7%20Embedded%20Hardware%20%E2%80%94%20Mumbai&descAlignY=72&descSize=17" alt="Aditya Jadhav" width="100%" />
 </p>
 
 <p align="center">
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://adityajadhav.space"><img src="https://img.shields.io/badge/Portfolio-adityajadhav.space-111110?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jadhavaaditya"><img src="https://img.shields.io/badge/LinkedIn-111110?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/aditya._.jadhav/"><img src="https://img.shields.io/badge/Instagram-111110?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:adityajadhav130706@gmail.com"><img src="https://img.shields.io/badge/Email-111110?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://adityajadhav.space"><img src="https://img.shields.io/badge/Portfolio-adityajadhav.space-f4f3ef?style=for-the-badge&logo=googlechrome&logoColor=2b3bff" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jadhavaaditya"><img src="https://img.shields.io/badge/LinkedIn-f4f3ef?style=for-the-badge&logo=linkedin&logoColor=2b3bff" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/aditya._.jadhav/"><img src="https://img.shields.io/badge/Instagram-f4f3ef?style=for-the-badge&logo=instagram&logoColor=2b3bff" alt="Instagram" /></a>
+  <a href="mailto:adityajadhav130706@gmail.com"><img src="https://img.shields.io/badge/Email-f4f3ef?style=for-the-badge&logo=gmail&logoColor=2b3bff" alt="Email" /></a>
 </p>
 
 ---
@@ -69,10 +69,10 @@ I'm an Electronics & Computer Engineering student at **Thakur Shyamnarayan Engin
 <p align="center">
   <b>AI, Vision & Hardware</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi&theme=light" alt="OpenCV, Arduino, Raspberry Pi" /><br/><br/>
-  <img src="https://img.shields.io/badge/ESP32-111110?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/NumPy-111110?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/KiCad-111110?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/Groq%20%C2%B7%20LLaMA-111110?style=for-the-badge&logoColor=white" alt="Groq and LLaMA" />
+  <img src="https://img.shields.io/badge/ESP32-f4f3ef?style=for-the-badge&logo=espressif&logoColor=2b3bff" alt="ESP32" />
+  <img src="https://img.shields.io/badge/NumPy-f4f3ef?style=for-the-badge&logo=numpy&logoColor=2b3bff" alt="NumPy" />
+  <img src="https://img.shields.io/badge/KiCad-f4f3ef?style=for-the-badge&logo=kicad&logoColor=2b3bff" alt="KiCad" />
+  <img src="https://img.shields.io/badge/Groq%20%C2%B7%20LLaMA-f4f3ef?style=for-the-badge&logoColor=2b3bff" alt="Groq and LLaMA" />
 </p>
 
 <p align="center">
@@ -140,5 +140,5 @@ Private notes-sharing app for a study group.<br/><br/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=111110&height=60&section=footer&text=adityajadhav.space&fontSize=20&fontColor=f4f3ef" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=f4f3ef&height=60&section=footer&text=adityajadhav.space&fontSize=20&fontColor=111110" alt="" width="100%" />
 </p>
