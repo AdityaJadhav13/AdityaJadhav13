@@ -1,10 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=f4f3ef&height=170&section=header&text=ADITYA%20JADHAV&fontSize=60&fontColor=111110&fontAlignY=42&desc=Apps%20%C2%B7%20AI%20%C2%B7%20Embedded%20Hardware%20%E2%80%94%20Mumbai&descAlignY=72&descSize=17" alt="Aditya Jadhav" width="100%" />
-</p>
-
-<p align="center">
-  <img src="assets/banner-collage.jpg" alt="Real photos of Aditya Jadhav's robots, ESP32 builds, solar prototype and hackathon trophies, with the Claude and ChatGPT logos" width="100%" />
+  <img src="assets/banner-collage.jpg" alt="Aditya Jadhav — Apps, AI, Embedded Hardware, Mumbai. Real photos of's robots, ESP32 builds, solar prototype and hackathon trophies, with the Claude and ChatGPT logos" width="100%" />
 </p>
 
 <p align="center">
