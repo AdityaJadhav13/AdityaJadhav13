@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="assets/banner-collage.jpg" alt="Aditya Jadhav — Apps, AI, Embedded Hardware, Mumbai. Real photos of's robots, ESP32 builds, solar prototype and hackathon trophies, with the Claude and ChatGPT logos" width="100%" />
+  <img src="assets/banner-collage.jpg" alt="Aditya Jadhav — Apps, AI, Embedded Hardware, Mumbai. Real photos of robots, ESP32 builds, solar prototype and hackathon trophies, with the Claude and ChatGPT logos" width="100%" />
 </p>
 
 <p align="center">
