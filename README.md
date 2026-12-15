@@ -1,21 +1,144 @@
-# 💫 About Me:
-👨‍💻 Engineering undergraduate | Electronics & Computer Science<br>🚀 Focused on production-ready apps & scalable backend systems<br><br>🔧 Full-stack development (Flutter • Firebase • REST APIs)<br>🧠 Backend architecture • Data modeling • AI-assisted workflows<br>🤖 Robotics • Embedded systems • Applied electronics<br><br>🛠 Tech Stack<br>Dart | C/C++ | Python | Java (basic)<br>Flutter | Firebase (Auth, Firestore, Storage)<br>Arduino | ESP | Git | GitHub | Figma | VS Code | Android Studio
+<!-- Header -->
+<p align="center">
+  <img src="assets/banner-collage.jpg" alt="Aditya Jadhav — Apps, AI, Embedded Hardware, Mumbai. Real photos of's robots, ESP32 builds, solar prototype and hackathon trophies, with the Claude and ChatGPT logos" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://adityajadhav.space">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F26B1D&center=true&vCenter=true&width=640&lines=Research+Intern+%40+IIT+(BHU)+Varanasi;Electronics+%26+Computer+Engineering+%40+TSEC;I+build+Flutter+apps%2C+computer+vision+and+robots;Hackathon+winner+%C2%B7+India+Innovates+finalist" alt="Typing intro" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aditya._.jadhav) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityajadhav130706@gmail.com) 
-
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=plastic&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=plastic&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=plastic&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=plastic&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AdityaJadhav13&theme=swift&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AdityaJadhav13&theme=swift&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaJadhav13&theme=swift&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AdityaJadhav13&theme=swift&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <a href="https://adityajadhav.space"><img src="https://img.shields.io/badge/Portfolio-adityajadhav.space-f4f3ef?style=for-the-badge&labelColor=f4f3ef&logo=googlechrome&logoColor=2b3bff" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jadhavaaditya"><img src="https://img.shields.io/badge/LinkedIn-f4f3ef?style=for-the-badge&logo=linkedin&logoColor=2b3bff" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/aditya._.jadhav/"><img src="https://img.shields.io/badge/Instagram-f4f3ef?style=for-the-badge&logo=instagram&logoColor=2b3bff" alt="Instagram" /></a>
+  <a href="mailto:adityajadhav130706@gmail.com"><img src="https://img.shields.io/badge/Email-f4f3ef?style=for-the-badge&logo=gmail&logoColor=2b3bff" alt="Email" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AdityaJadhav13&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👋 Hi, I'm Aditya
+
+I'm an Electronics & Computer Engineering student at **Thakur Shyamnarayan Engineering College (TSEC)**, University of Mumbai. I like building things end to end, from the Flutter app on your phone to the ESP32 on the bench.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🚀 Experience
+- **Research Intern**, IIT (BHU) Varanasi<br/><sub>Dept. of Electrical Engineering, under Dr. Chinmaya K. A. · Dec 2026 – now</sub>
+- **R&D Engineering Intern**, UNIVITT AI Technologies<br/><sub>Alloy-wheel inspection PoC · ~94–95% accuracy · Jun – Jul 2026</sub>
+- **Technical Editor & Digital Ops**, My Maha Rashtra<br/><sub>Aug 2025 – now</sub>
+- **Technical Head**, Robotics & Automation Club, TSEC<br/><sub>Jan 2024 – now</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏆 Achievements
+- 🥇 **Winner**, Hack It Out 2.0
+- 🥈 **2nd Place**, Hackanova 5.0 (TCET, 36 h)
+- 🥈 **2nd Place**, HackSpark 2.0 (TSEC, 24 h)
+- 🥈 **2nd Place**, St. Xavier's Hardware Hackathon
+- 🇮🇳 **Top 8 Finalist**, India Innovates 2026<br/><sub>Presented to Delhi CM Rekha Gupta</sub>
+- 🚆 **Top 10 + Consolation Prize**, M-Indicator AI Hackathon
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛠️ What I build with
+
+<p align="center">
+  <b>Languages</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=dart,py,c,cpp,js,ts,html,css&theme=light" alt="Dart, Python, C, C++, JavaScript, TypeScript, HTML, CSS" />
+</p>
+
+<p align="center">
+  <b>Apps & Web</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,tailwind,flask,fastapi,wordpress&theme=light" alt="Flutter, React, Next.js, Tailwind, Flask, FastAPI, WordPress" />
+</p>
+
+<p align="center">
+  <b>Backend & Cloud</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,vercel&theme=light" alt="Firebase, Supabase, Vercel" />
+</p>
+
+<p align="center">
+  <b>AI, Vision & Hardware</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi&theme=light" alt="OpenCV, Arduino, Raspberry Pi" /><br/><br/>
+  <img src="https://img.shields.io/badge/ESP32-f4f3ef?style=for-the-badge&logo=espressif&logoColor=2b3bff" alt="ESP32" />
+  <img src="https://img.shields.io/badge/NumPy-f4f3ef?style=for-the-badge&logo=numpy&logoColor=2b3bff" alt="NumPy" />
+  <img src="https://img.shields.io/badge/KiCad-f4f3ef?style=for-the-badge&logo=kicad&logoColor=2b3bff" alt="KiCad" />
+  <img src="https://img.shields.io/badge/Groq%20%C2%B7%20LLaMA-f4f3ef?style=for-the-badge&logoColor=2b3bff" alt="Groq and LLaMA" />
+</p>
+
+<p align="center">
+  <b>Tools</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma&theme=light" alt="Git, GitHub, VS Code, Android Studio, Figma" />
+</p>
+
+---
+
+### 🧩 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mymaharashtra.in/"><img src="assets/my-maha-rashtra.png" alt="My Maha Rashtra news website" /></a>
+<h4>📰 My Maha Rashtra — News Website</h4>
+The newspaper's full website, which I built and run: Marathi and English publishing, an online e-paper, hosting and SEO.<br/><br/>
+<code>WordPress</code> <code>SEO</code> <code>Hosting</code><br/><br/>
+<a href="https://mymaharashtra.in/"><b>Visit the site →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AdityaJadhav13/Paginator"><img src="assets/paginator.png" alt="Paginator editor" /></a>
+<h4>📄 Paginator</h4>
+A newspaper production system for article layout, pagination and editorial refinement. In active development.<br/><br/>
+<code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code><br/><br/>
+<a href="https://github.com/AdityaJadhav13/Paginator"><b>View the repo →</b></a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="assets/app-screens.png" alt="App screens from M-Indicator 2.0 and Aura One" />
+<h4>📱 App UI — M-Indicator 2.0 & Aura One</h4>
+<b>M-Indicator 2.0</b>: an AI transit companion for Mumbai with live navigation, coach-wise crowd intelligence and Groq-powered travel insights (<code>Flutter</code> <code>Supabase</code> <code>Groq</code>). <b>Aura One</b> (SIH, MRPL): a passive H₂S dosimeter workflow that scans an Aura Band and records and reports readings (<code>Flutter</code> <code>Computer vision</code>).
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://revarq.vercel.app/"><img src="assets/revarq.png" alt="REVARQ website" /></a>
+<h4>☀️ REVARQ — Adaptive Solar Array</h4>
+Module-level sensing, topology reconfiguration and a SCADA-style dashboard. Faraway 2026 finalist project.<br/><br/>
+<code>ESP32</code> <code>C++</code> <code>Flutter</code> <code>Next.js</code> <code>KiCad</code>
+</td>
+<td width="50%" valign="top">
+<h4>👁️ AI Crowd Monitoring</h4>
+Real-time crowd anomaly detection and stampede early warning. Won Hack It Out 2.0.<br/><br/>
+<code>Python</code> <code>OpenCV</code> <code>NumPy</code><br/><br/>
+<a href="https://github.com/AdityaJadhav13/crowd-safety-monitoring-system"><b>View the repo →</b></a>
+<br/><br/>
+<h4>📝 Kaam25</h4>
+Private notes-sharing app for a study group.<br/><br/>
+<code>Flutter</code> <code>Firebase</code> <code>Riverpod</code><br/><br/>
+<a href="https://github.com/AdityaJadhav13/Kaam25"><b>View the repo →</b></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://adityajadhav.space/work"><b>See everything at adityajadhav.space/work →</b></a></p>
+
+---
+
+### 📊 Languages I write most
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaJadhav13&layout=compact&hide_border=true&bg_color=f4f3ef&title_color=2b3bff&text_color=111110&custom_title=Most%20used%20languages" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=f4f3ef&height=60&section=footer&text=adityajadhav.space&fontSize=20&fontColor=111110" alt="" width="100%" />
+</p>
